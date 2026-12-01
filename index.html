@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Typing Practice Pad</title>
+<style>
+body{font-family:Arial;background:#f5f3ff;padding:25px}
+main{max-width:550px;margin:auto;background:white;padding:25px;border-radius:12px}
+textarea,button{width:100%;padding:12px;margin:10px 0;box-sizing:border-box}
+textarea{height:120px}
+button{background:#6d28d9;color:white;border:0;cursor:pointer}
+#sample{background:#ede9fe;padding:15px;line-height:1.7}
+</style>
+</head>
+<body>
+<main>
+<h1>Typing Practice Pad</h1>
+<p id="sample">Practice makes progress. Consistent effort helps improve typing accuracy and speed.</p>
+<textarea id="input" placeholder="Type the sentence above..."></textarea>
+<button id="check">Check Performance</button>
+<h3 id="result">Your results will appear here.</h3>
+</main>
+<script>
+const sample=document.getElementById("sample").textContent;
+const input=document.getElementById("input");
+const result=document.getElementById("result");
+
+document.getElementById("check").onclick=()=>{
+const typed=input.value;
+if(!typed.trim()){
+result.textContent="Start typing before checking.";
+return;
+}
+let correct=0;
+for(let i=0;i<Math.min(typed.length,sample.length);i++){
+if(typed[i]===sample[i])correct++;
+}
+const accuracy=(correct/Math.max(typed.length,sample.length))*100;
+const words=typed.trim().split(/\s+/).length;
+result.textContent=
+"Characters: "+typed.length+
+" | Correct: "+correct+
+" | Accuracy: "+accuracy.toFixed(1)+"%"+
+" | Words typed: "+words;
+};
+</script>
+</body>
+</html>
