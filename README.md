@@ -1,1 +1,12 @@
-# typing-practice-pad
+# Typing Practice Pad
+
+A simple application for practicing typing.
+
+## Features
+- Practice typing text
+- Track typing speed
+- Check typing accuracy
+- Improve typing skills
+
+## Purpose
+To help users improve their typing performance.
