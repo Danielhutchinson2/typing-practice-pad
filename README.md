@@ -10,3 +10,5 @@ A simple application for practicing typing.
 
 ## Purpose
 To help users improve their typing performance.
+## Usage
+Practice typing different texts and work on improving your typing accuracy.
