@@ -12,3 +12,5 @@ A simple application for practicing typing.
 To help users improve their typing performance.
 ## Usage
 Practice typing different texts and work on improving your typing accuracy.
+## Example
+Practice typing a short paragraph to improve accuracy.
