@@ -14,3 +14,5 @@ To help users improve their typing performance.
 Practice typing different texts and work on improving your typing accuracy.
 ## Example
 Practice typing a short paragraph to improve accuracy.
+## Project Goals
+Encourage improvements in typing speed and accuracy.
