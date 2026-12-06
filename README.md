@@ -16,3 +16,6 @@ Practice typing different texts and work on improving your typing accuracy.
 Practice typing a short paragraph to improve accuracy.
 ## Project Goals
 Encourage improvements in typing speed and accuracy.
+## Key Benefits
+- Regular typing practice
+- Improved typing accuracy
