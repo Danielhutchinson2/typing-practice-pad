@@ -19,3 +19,5 @@ Encourage improvements in typing speed and accuracy.
 ## Key Benefits
 - Regular typing practice
 - Improved typing accuracy
+## Future Improvements
+- Add different typing difficulty levels.
