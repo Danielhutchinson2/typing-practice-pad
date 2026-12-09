@@ -21,3 +21,5 @@ Encourage improvements in typing speed and accuracy.
 - Improved typing accuracy
 ## Future Improvements
 - Add different typing difficulty levels.
+## Usage Tips
+Focus on typing accuracy before increasing speed.
