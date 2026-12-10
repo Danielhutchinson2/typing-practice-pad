@@ -23,3 +23,5 @@ Encourage improvements in typing speed and accuracy.
 - Add different typing difficulty levels.
 ## Usage Tips
 Focus on typing accuracy before increasing speed.
+## Testing Checklist
+- [ ] Check typing accuracy calculations.
